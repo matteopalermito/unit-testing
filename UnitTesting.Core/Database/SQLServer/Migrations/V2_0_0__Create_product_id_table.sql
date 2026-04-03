@@ -1,0 +1,4 @@
+CREATE TABLE t_productId(
+    product VARCHAR(256) NOT NULL PRIMARY KEY,
+    id VARCHAR(256) NOT NULL,
+);
